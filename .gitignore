@@ -1,0 +1,12 @@
+# Office and Power BI temporary files
+~$*
+*.tmp
+*.temp
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+.idea/
